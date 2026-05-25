@@ -1,0 +1,15 @@
+node_modules/
+dist/
+build/
+.tmp/
+release*/
+.env
+.env.local
+*.local
+*.log
+*.cache
+*.tsbuildinfo
+.DS_Store
+.idea/
+.vscode/
+tracker-preview.png
